@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "493578964777",
+    "project_id": "cpr-market",
+    "storage_bucket": "cpr-market.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493578964777:android:d94fd17d70d306bfae7138",
+        "android_client_info": {
+          "package_name": "com.cpr.market.cprmarket"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7-2pjfx8bkrFFSg9mYwcO-p-R8hRo4Ls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
